@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(New-Item -ItemType File -Path \"D:\\\\All projects\\\\r project\\\\drug-inventory-system\\\\README.md\" -Force)",
+      "Bash(Out-Null)",
+      "PowerShell(New-Item -ItemType File -Path \"D:\\\\All projects\\\\r project\\\\drug-inventory-system\\\\README.md\" -Force)"
+    ]
+  }
+}

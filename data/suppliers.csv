@@ -1,0 +1,202 @@
+"id","name","contact","user_id","phone","email","address","created_at"
+"1","Supplier_1","9642820201","8",NA,NA,NA,NA
+"2","Supplier_2","9105260612","24",NA,NA,NA,NA
+"3","Supplier_3","9404640145","16",NA,NA,NA,NA
+"4","Supplier_4","9167069206","7",NA,NA,NA,NA
+"5","Supplier_5","9146144496","16",NA,NA,NA,NA
+"6","Supplier_6","9361611776","20",NA,NA,NA,NA
+"7","Supplier_7","9333206878","30",NA,NA,NA,NA
+"8","Supplier_8","9468932091","24",NA,NA,NA,NA
+"9","Supplier_9","9907078549","25",NA,NA,NA,NA
+"10","Supplier_10","9272151311","35",NA,NA,NA,NA
+"11","Supplier_11","9814041243","33",NA,NA,NA,NA
+"12","Supplier_12","9509033439","11",NA,NA,NA,NA
+"13","Supplier_13","9384740802","7",NA,NA,NA,NA
+"14","Supplier_14","9964544662","46",NA,NA,NA,NA
+"15","Supplier_15","9847843476","41",NA,NA,NA,NA
+"16","Supplier_16","9370939419","15",NA,NA,NA,NA
+"17","Supplier_17","9234867911","23",NA,NA,NA,NA
+"18","Supplier_18","9534915017","32",NA,NA,NA,NA
+"19","Supplier_19","9275371031","44",NA,NA,NA,NA
+"20","Supplier_20","9681681385","13",NA,NA,NA,NA
+"21","Supplier_21","9325241132","15",NA,NA,NA,NA
+"22","Supplier_22","9551627378","26",NA,NA,NA,NA
+"23","Supplier_23","9803350173","7",NA,NA,NA,NA
+"24","Supplier_24","9584324848","37",NA,NA,NA,NA
+"25","Supplier_25","9818663569","48",NA,NA,NA,NA
+"26","Supplier_26","9624871546","17",NA,NA,NA,NA
+"27","Supplier_27","9580268186","4",NA,NA,NA,NA
+"28","Supplier_28","9770499209","38",NA,NA,NA,NA
+"29","Supplier_29","9106500154","35",NA,NA,NA,NA
+"30","Supplier_30","9370319902","16",NA,NA,NA,NA
+"31","Supplier_31","9396523329","16",NA,NA,NA,NA
+"32","Supplier_32","9158053707","24",NA,NA,NA,NA
+"33","Supplier_33","9571548921","31",NA,NA,NA,NA
+"34","Supplier_34","9632102714","26",NA,NA,NA,NA
+"35","Supplier_35","9349387685","20",NA,NA,NA,NA
+"36","Supplier_36","9996300104","27",NA,NA,NA,NA
+"37","Supplier_37","9783495666","41",NA,NA,NA,NA
+"38","Supplier_38","9627850812","23",NA,NA,NA,NA
+"39","Supplier_39","9178986308","42",NA,NA,NA,NA
+"40","Supplier_40","9838182706","36",NA,NA,NA,NA
+"41","Supplier_41","9812232309","4",NA,NA,NA,NA
+"42","Supplier_42","9882350559","15",NA,NA,NA,NA
+"43","Supplier_43","9405700096","46",NA,NA,NA,NA
+"44","Supplier_44","9127501357","32",NA,NA,NA,NA
+"45","Supplier_45","9593780238","16",NA,NA,NA,NA
+"46","Supplier_46","9130674214","19",NA,NA,NA,NA
+"47","Supplier_47","9102417119","32",NA,NA,NA,NA
+"48","Supplier_48","9568631503","28",NA,NA,NA,NA
+"49","Supplier_49","9911465698","22",NA,NA,NA,NA
+"50","Supplier_50","9379189850","37",NA,NA,NA,NA
+"51","Supplier_51","9210518689","20",NA,NA,NA,NA
+"52","Supplier_52","9500775602","30",NA,NA,NA,NA
+"53","Supplier_53","9285127371","46",NA,NA,NA,NA
+"54","Supplier_54","9328309310","10",NA,NA,NA,NA
+"55","Supplier_55","9214965648","14",NA,NA,NA,NA
+"56","Supplier_56","9316782450","16",NA,NA,NA,NA
+"57","Supplier_57","9151547893","31",NA,NA,NA,NA
+"58","Supplier_58","9110015516","26",NA,NA,NA,NA
+"59","Supplier_59","9470018271","11",NA,NA,NA,NA
+"60","Supplier_60","9658898421","19",NA,NA,NA,NA
+"61","Supplier_61","9471346283","23",NA,NA,NA,NA
+"62","Supplier_62","9443556857","18",NA,NA,NA,NA
+"63","Supplier_63","9698543787","19",NA,NA,NA,NA
+"64","Supplier_64","9396111198","39",NA,NA,NA,NA
+"65","Supplier_65","9649458000","22",NA,NA,NA,NA
+"66","Supplier_66","9372841030","34",NA,NA,NA,NA
+"67","Supplier_67","9595491702","10",NA,NA,NA,NA
+"68","Supplier_68","9886987297","38",NA,NA,NA,NA
+"69","Supplier_69","9875497987","1",NA,NA,NA,NA
+"70","Supplier_70","9563188030","7",NA,NA,NA,NA
+"71","Supplier_71","9836651053","34",NA,NA,NA,NA
+"72","Supplier_72","9932147026","19",NA,NA,NA,NA
+"73","Supplier_73","9710317904","29",NA,NA,NA,NA
+"74","Supplier_74","9975937340","43",NA,NA,NA,NA
+"75","Supplier_75","9342634518","6",NA,NA,NA,NA
+"76","Supplier_76","9896232591","6",NA,NA,NA,NA
+"77","Supplier_77","9386442685","46",NA,NA,NA,NA
+"78","Supplier_78","9264374578","1",NA,NA,NA,NA
+"79","Supplier_79","9486646520","33",NA,NA,NA,NA
+"80","Supplier_80","9151143833","39",NA,NA,NA,NA
+"81","Supplier_81","9726009142","49",NA,NA,NA,NA
+"82","Supplier_82","9457373340","27",NA,NA,NA,NA
+"83","Supplier_83","9679053403","3",NA,NA,NA,NA
+"84","Supplier_84","9221778476","13",NA,NA,NA,NA
+"85","Supplier_85","9442977158","16",NA,NA,NA,NA
+"86","Supplier_86","9472375508","1",NA,NA,NA,NA
+"87","Supplier_87","9320868374","47",NA,NA,NA,NA
+"88","Supplier_88","9438926680","39",NA,NA,NA,NA
+"89","Supplier_89","9555312618","30",NA,NA,NA,NA
+"90","Supplier_90","9463079226","20",NA,NA,NA,NA
+"91","Supplier_91","9719860241","15",NA,NA,NA,NA
+"92","Supplier_92","9627867445","20",NA,NA,NA,NA
+"93","Supplier_93","9627011060","48",NA,NA,NA,NA
+"94","Supplier_94","9331323627","18",NA,NA,NA,NA
+"95","Supplier_95","9761510294","27",NA,NA,NA,NA
+"96","Supplier_96","9765815185","37",NA,NA,NA,NA
+"97","Supplier_97","9699845144","39",NA,NA,NA,NA
+"98","Supplier_98","9191439504","35",NA,NA,NA,NA
+"99","Supplier_99","9978193972","6",NA,NA,NA,NA
+"100","Supplier_100","9159738451","30",NA,NA,NA,NA
+"101","pharma","raju","51","9966642483","akkenapallysrinidhi@gmail.com","Narapally","2026-04-06 12:53:44"
+"102","HealthPlus 1","Anita Sharma","54","9963193109","anita.sharma1@example.com","2, Hyderabad, India","2026-04-06"
+"103","CareMed 2","Amit Patel","54","9963193109","amit.patel2@example.com","160, Mumbai, India","2026-04-06"
+"104","MediLife 3","Priya Nair","54","9963193109","priya.nair3@example.com","56, Jaipur, India","2026-04-06"
+"105","HealWell 4","Priya Nair","54","9963193109","priya.nair4@example.com","13, Hyderabad, India","2026-04-06"
+"106","CareMed 5","Karan Mehta","54","9963193109","karan.mehta5@example.com","27, Ahmedabad, India","2026-04-06"
+"107","MediLife 6","Karan Mehta","54","9963193109","karan.mehta6@example.com","171, Jaipur, India","2026-04-06"
+"108","Medico 7","Karan Mehta","54","9963193109","karan.mehta7@example.com","180, Mumbai, India","2026-04-06"
+"109","CareMed 8","Priya Nair","54","9963193109","priya.nair8@example.com","164, Pune, India","2026-04-06"
+"110","Medico 9","Pooja Reddy","54","9963193109","pooja.reddy9@example.com","190, Pune, India","2026-04-06"
+"111","PharmaCorp 10","Karan Mehta","54","9963193109","karan.mehta10@example.com","28, Delhi, India","2026-04-06"
+"112","Wellness Ltd 11","Rajesh Kumar","54","9963193109","rajesh.kumar11@example.com","133, Pune, India","2026-04-06"
+"113","PharmaVista 12","Karan Mehta","54","9963193109","karan.mehta12@example.com","25, Jaipur, India","2026-04-06"
+"114","MediLife 13","Anita Sharma","54","9963193109","anita.sharma13@example.com","15, Chennai, India","2026-04-06"
+"115","HealthPlus 14","Rahul Verma","54","9963193109","rahul.verma14@example.com","31, Pune, India","2026-04-06"
+"116","BioCare 15","Pooja Reddy","54","9963193109","pooja.reddy15@example.com","8, Chennai, India","2026-04-06"
+"117","MediLife 16","Sneha Iyer","54","9963193109","sneha.iyer16@example.com","166, Delhi, India","2026-04-06"
+"118","PharmaVista 17","Pooja Reddy","54","9963193109","pooja.reddy17@example.com","128, Delhi, India","2026-04-06"
+"119","PharmaCorp 18","Amit Patel","54","9963193109","amit.patel18@example.com","193, Kolkata, India","2026-04-06"
+"120","HealthPlus 19","Karan Mehta","54","9963193109","karan.mehta19@example.com","63, Delhi, India","2026-04-06"
+"121","Wellness Ltd 20","Priya Nair","54","9963193109","priya.nair20@example.com","61, Pune, India","2026-04-06"
+"122","HealthPlus 21","Anita Sharma","54","9963193109","anita.sharma21@example.com","171, Jaipur, India","2026-04-06"
+"123","MediLife 22","Rajesh Kumar","54","9963193109","rajesh.kumar22@example.com","27, Bangalore, India","2026-04-06"
+"124","Medico 23","Amit Patel","54","9963193109","amit.patel23@example.com","156, Ahmedabad, India","2026-04-06"
+"125","CareMed 24","Priya Nair","54","9963193109","priya.nair24@example.com","70, Bangalore, India","2026-04-06"
+"126","LifeLine 25","Pooja Reddy","54","9963193109","pooja.reddy25@example.com","176, Jaipur, India","2026-04-06"
+"127","HealWell 26","Neha Gupta","54","9963193109","neha.gupta26@example.com","195, Mumbai, India","2026-04-06"
+"128","Medico 27","Neha Gupta","54","9963193109","neha.gupta27@example.com","81, Kolkata, India","2026-04-06"
+"129","PharmaCorp 28","Sneha Iyer","54","9963193109","sneha.iyer28@example.com","103, Ahmedabad, India","2026-04-06"
+"130","BioCare 29","Amit Patel","54","9963193109","amit.patel29@example.com","154, Jaipur, India","2026-04-06"
+"131","HealthPlus 30","Neha Gupta","54","9963193109","neha.gupta30@example.com","14, Jaipur, India","2026-04-06"
+"132","LifeLine 31","Neha Gupta","54","9963193109","neha.gupta31@example.com","68, Mumbai, India","2026-04-06"
+"133","MediLife 32","Priya Nair","54","9963193109","priya.nair32@example.com","131, Kolkata, India","2026-04-06"
+"134","BioCare 33","Rahul Verma","54","9963193109","rahul.verma33@example.com","81, Ahmedabad, India","2026-04-06"
+"135","LifeLine 34","Neha Gupta","54","9963193109","neha.gupta34@example.com","45, Jaipur, India","2026-04-06"
+"136","Medico 35","Sneha Iyer","54","9963193109","sneha.iyer35@example.com","9, Chennai, India","2026-04-06"
+"137","BioCare 36","Pooja Reddy","54","9963193109","pooja.reddy36@example.com","17, Chennai, India","2026-04-06"
+"138","MediLife 37","Rajesh Kumar","54","9963193109","rajesh.kumar37@example.com","151, Mumbai, India","2026-04-06"
+"139","HealWell 38","Priya Nair","54","9963193109","priya.nair38@example.com","28, Chennai, India","2026-04-06"
+"140","MediLife 39","Pooja Reddy","54","9963193109","pooja.reddy39@example.com","25, Hyderabad, India","2026-04-06"
+"141","BioCare 40","Sneha Iyer","54","9963193109","sneha.iyer40@example.com","3, Kolkata, India","2026-04-06"
+"142","HealWell 41","Sneha Iyer","54","9963193109","sneha.iyer41@example.com","171, Chennai, India","2026-04-06"
+"143","HealthPlus 42","Rahul Verma","54","9963193109","rahul.verma42@example.com","173, Kolkata, India","2026-04-06"
+"144","HealWell 43","Sneha Iyer","54","9963193109","sneha.iyer43@example.com","195, Kolkata, India","2026-04-06"
+"145","Medico 44","Rajesh Kumar","54","9963193109","rajesh.kumar44@example.com","178, Ahmedabad, India","2026-04-06"
+"146","BioCare 45","Karan Mehta","54","9963193109","karan.mehta45@example.com","25, Bangalore, India","2026-04-06"
+"147","PharmaVista 46","Priya Nair","54","9963193109","priya.nair46@example.com","61, Pune, India","2026-04-06"
+"148","PharmaVista 47","Priya Nair","54","9963193109","priya.nair47@example.com","111, Kolkata, India","2026-04-06"
+"149","HealWell 48","Rajesh Kumar","54","9963193109","rajesh.kumar48@example.com","85, Bangalore, India","2026-04-06"
+"150","BioCare 49","Sneha Iyer","54","9963193109","sneha.iyer49@example.com","93, Delhi, India","2026-04-06"
+"151","PharmaVista 50","Amit Patel","54","9963193109","amit.patel50@example.com","126, Hyderabad, India","2026-04-06"
+"152","BioCare 51","Vikram Singh","54","9963193109","vikram.singh51@example.com","3, Pune, India","2026-04-06"
+"153","LifeLine 52","Rajesh Kumar","54","9963193109","rajesh.kumar52@example.com","189, Delhi, India","2026-04-06"
+"154","Wellness Ltd 53","Priya Nair","54","9963193109","priya.nair53@example.com","96, Ahmedabad, India","2026-04-06"
+"155","PharmaCorp 54","Amit Patel","54","9963193109","amit.patel54@example.com","165, Delhi, India","2026-04-06"
+"156","BioCare 55","Vikram Singh","54","9963193109","vikram.singh55@example.com","164, Bangalore, India","2026-04-06"
+"157","HealWell 56","Anita Sharma","54","9963193109","anita.sharma56@example.com","182, Ahmedabad, India","2026-04-06"
+"158","MediLife 57","Priya Nair","54","9963193109","priya.nair57@example.com","8, Chennai, India","2026-04-06"
+"159","BioCare 58","Pooja Reddy","54","9963193109","pooja.reddy58@example.com","10, Mumbai, India","2026-04-06"
+"160","HealWell 59","Neha Gupta","54","9963193109","neha.gupta59@example.com","168, Mumbai, India","2026-04-06"
+"161","PharmaCorp 60","Rahul Verma","54","9963193109","rahul.verma60@example.com","176, Chennai, India","2026-04-06"
+"162","Wellness Ltd 61","Karan Mehta","54","9963193109","karan.mehta61@example.com","132, Delhi, India","2026-04-06"
+"163","HealthPlus 62","Anita Sharma","54","9963193109","anita.sharma62@example.com","154, Chennai, India","2026-04-06"
+"164","Wellness Ltd 63","Priya Nair","54","9963193109","priya.nair63@example.com","139, Jaipur, India","2026-04-06"
+"165","BioCare 64","Karan Mehta","54","9963193109","karan.mehta64@example.com","116, Ahmedabad, India","2026-04-06"
+"166","MediLife 65","Vikram Singh","54","9963193109","vikram.singh65@example.com","29, Hyderabad, India","2026-04-06"
+"167","HealthPlus 66","Karan Mehta","54","9963193109","karan.mehta66@example.com","53, Mumbai, India","2026-04-06"
+"168","LifeLine 67","Sneha Iyer","54","9963193109","sneha.iyer67@example.com","134, Ahmedabad, India","2026-04-06"
+"169","PharmaCorp 68","Priya Nair","54","9963193109","priya.nair68@example.com","103, Hyderabad, India","2026-04-06"
+"170","CareMed 69","Rajesh Kumar","54","9963193109","rajesh.kumar69@example.com","198, Chennai, India","2026-04-06"
+"171","LifeLine 70","Pooja Reddy","54","9963193109","pooja.reddy70@example.com","62, Jaipur, India","2026-04-06"
+"172","PharmaCorp 71","Priya Nair","54","9963193109","priya.nair71@example.com","31, Pune, India","2026-04-06"
+"173","CareMed 72","Neha Gupta","54","9963193109","neha.gupta72@example.com","152, Hyderabad, India","2026-04-06"
+"174","HealWell 73","Vikram Singh","54","9963193109","vikram.singh73@example.com","141, Ahmedabad, India","2026-04-06"
+"175","BioCare 74","Karan Mehta","54","9963193109","karan.mehta74@example.com","179, Mumbai, India","2026-04-06"
+"176","HealthPlus 75","Rahul Verma","54","9963193109","rahul.verma75@example.com","195, Kolkata, India","2026-04-06"
+"177","MediLife 76","Vikram Singh","54","9963193109","vikram.singh76@example.com","97, Bangalore, India","2026-04-06"
+"178","CareMed 77","Neha Gupta","54","9963193109","neha.gupta77@example.com","153, Bangalore, India","2026-04-06"
+"179","CareMed 78","Neha Gupta","54","9963193109","neha.gupta78@example.com","11, Mumbai, India","2026-04-06"
+"180","BioCare 79","Amit Patel","54","9963193109","amit.patel79@example.com","114, Kolkata, India","2026-04-06"
+"181","Medico 80","Rahul Verma","54","9963193109","rahul.verma80@example.com","40, Jaipur, India","2026-04-06"
+"182","MediLife 81","Karan Mehta","54","9963193109","karan.mehta81@example.com","106, Delhi, India","2026-04-06"
+"183","Wellness Ltd 82","Pooja Reddy","54","9963193109","pooja.reddy82@example.com","17, Kolkata, India","2026-04-06"
+"184","PharmaVista 83","Vikram Singh","54","9963193109","vikram.singh83@example.com","5, Kolkata, India","2026-04-06"
+"185","BioCare 84","Pooja Reddy","54","9963193109","pooja.reddy84@example.com","181, Chennai, India","2026-04-06"
+"186","PharmaVista 85","Vikram Singh","54","9963193109","vikram.singh85@example.com","133, Pune, India","2026-04-06"
+"187","CareMed 86","Anita Sharma","54","9963193109","anita.sharma86@example.com","165, Hyderabad, India","2026-04-06"
+"188","Wellness Ltd 87","Rahul Verma","54","9963193109","rahul.verma87@example.com","176, Bangalore, India","2026-04-06"
+"189","Medico 88","Anita Sharma","54","9963193109","anita.sharma88@example.com","49, Chennai, India","2026-04-06"
+"190","MediLife 89","Rahul Verma","54","9963193109","rahul.verma89@example.com","85, Chennai, India","2026-04-06"
+"191","PharmaCorp 90","Amit Patel","54","9963193109","amit.patel90@example.com","18, Ahmedabad, India","2026-04-06"
+"192","LifeLine 91","Sneha Iyer","54","9963193109","sneha.iyer91@example.com","2, Pune, India","2026-04-06"
+"193","Medico 92","Sneha Iyer","54","9963193109","sneha.iyer92@example.com","136, Bangalore, India","2026-04-06"
+"194","Wellness Ltd 93","Vikram Singh","54","9963193109","vikram.singh93@example.com","186, Kolkata, India","2026-04-06"
+"195","LifeLine 94","Amit Patel","54","9963193109","amit.patel94@example.com","75, Hyderabad, India","2026-04-06"
+"196","PharmaVista 95","Neha Gupta","54","9963193109","neha.gupta95@example.com","73, Ahmedabad, India","2026-04-06"
+"197","Medico 96","Neha Gupta","54","9963193109","neha.gupta96@example.com","108, Hyderabad, India","2026-04-06"
+"198","MediLife 97","Priya Nair","54","9963193109","priya.nair97@example.com","91, Kolkata, India","2026-04-06"
+"199","Medico 98","Neha Gupta","54","9963193109","neha.gupta98@example.com","57, Jaipur, India","2026-04-06"
+"200","Medico 99","Amit Patel","54","9963193109","amit.patel99@example.com","23, Ahmedabad, India","2026-04-06"
+"201","Wellness Ltd 100","Sneha Iyer","54","9963193109","sneha.iyer100@example.com","12, Kolkata, India","2026-04-06"
