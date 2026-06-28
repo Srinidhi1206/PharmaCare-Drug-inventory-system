@@ -332,35 +332,6 @@ The **Analytics** page shows KPI cards, interactive Plotly charts, and the Reord
 
 ---
 
-## 📸 Screenshots
-
-> Screenshots below are placeholders. To add them: take screenshots of the running application, save them to a `screenshots/` folder in the project root, and the images will render here.
-
-**Dashboard**
-```
-screenshots/dashboard.png
-```
-
-**Inventory Management**
-```
-screenshots/inventory.png
-```
-
-**Transaction Ledger**
-```
-screenshots/transactions.png
-```
-
-**Alerts & Notifications**
-```
-screenshots/alerts.png
-```
-
-**Analytics Dashboard**
-```
-screenshots/analytics.png
-```
-
 ---
 
 ## 🗄 Data Schema
